@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPACE FIGHTER – Grafika Komputer </title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div id="game-wrapper">
+
+
+  <canvas id="gameCanvas"></canvas>
+
+ 
+  <div id="menuOverlay" class="overlay">
+    <div class="game-title">SPACE<br>FIGHTER</div>
+    <div class="game-subtitle">Proyek Grafika Komputer </div>
+    <div class="divider"></div>
+
+    <div class="score-display">
+      <div class="score-item">
+        <span class="score-label">Best Score</span>
+        <span class="score-value" id="menuHighScore">000000</span>
+      </div>
+    </div>
+
+    <button class="btn btn-primary" id="btnStart">▶ START GAME</button>
+    <button class="btn btn-sound" id="btnSoundMenu">🔊 SOUND ON</button>
+
+    <div class="controls-hint">
+      <div class="key-hint">
+        <span class="key-badge">W</span><span class="key-badge">A</span>
+        <span class="key-badge">S</span><span class="key-badge">D</span>
+        <span>Gerak</span>
+      </div>
+      <div class="key-hint">
+        <span class="key-badge">SPACE</span><span>Tembak</span>
+      </div>
+      <div class="key-hint">
+        <span class="key-badge">P</span><span>Pause</span>
+      </div>
+      <div class="key-hint">
+        <span class="key-badge">ESC</span><span>Pause</span>
+      </div>
+    </div>
+
+    <span class="version-tag">v1.0 · HTML5 Canvas · Vanilla JS</span>
+  </div>
+
+ 
+  <div id="pauseOverlay" class="overlay hidden">
+    <div class="pause-title">⏸ PAUSED</div>
+    <div class="divider"></div>
+    <button class="btn btn-primary"   id="btnResume">▶ RESUME</button>
+    <button class="btn btn-secondary" id="btnRestart">↺ RESTART</button>
+    <button class="btn btn-sound"     id="btnSoundPause">🔊 SOUND ON</button>
+  </div>
+
+  
+  <div id="gameoverOverlay" class="overlay hidden">
+    <div class="gameover-title">GAME OVER</div>
+    <div class="divider"></div>
+
+    <div class="score-display">
+      <div class="score-item">
+        <span class="score-label">Score</span>
+        <span class="score-value" id="goScore">0</span>
+      </div>
+      <div class="score-item">
+        <span class="score-label">Best</span>
+        <span class="score-value" id="goHighScore">0</span>
+      </div>
+    </div>
+
+    <button class="btn btn-primary" id="btnPlayAgain">▶ PLAY AGAIN</button>
+  </div>
+
+</div><!-- /game-wrapper -->
+
+<script src="script.js"></script>
+</body>
+</html>
